@@ -73,7 +73,7 @@ jobs:
         with:
           depwarn: error
       - name: "Run doctests"
-        if: ${{ matrix.julia-version == '1.10' }}
+        if: ${{ matrix.julia-version == '1.12' }}
         run: |
           julia --project=docs --color=yes --code-coverage -e '
             using Pkg
@@ -98,7 +98,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: julia-actions/setup-julia@v2
         with:
-          version: '1.10'
+          version: '1.12'
       - uses: julia-actions/cache@v2
       - uses: julia-actions/julia-buildpkg@v1
       - uses: julia-actions/julia-docdeploy@v1
