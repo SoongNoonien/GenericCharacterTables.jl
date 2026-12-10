@@ -395,7 +395,7 @@ classparams = [
   Parameters([Parameter(a, q + 1)], [((a) * 1//((q + 1) * 1//3))]),
   Parameters(
     [Parameter(a, q + 1), Parameter(b, q + 1)],
-    [((a) * 1//(q + 1)), ((b) * 1//(q + 1)), ((a - b) * 1//(q + 1))],
+    [((a - b) * 1//(q + 1)), ((2 * a + b) * 1//(q + 1)), ((a + 2 * b) * 1//(q + 1))],
   ),
   Parameters([Parameter(a, q^2 - 1)], [((a) * 1//(q - 1))]),
   Parameters([Parameter(a, q^2 - q + 1)], [((a) * 1//((q^2 - q + 1) * 1//3))]),
@@ -453,6 +453,10 @@ information = raw"""The generic character table of $\mathrm{SU}_3(q)$,
   $C_8^{(k)}$ has the eigenvalues $\tau^k$, $\tau^{-kq}$, $\tau^{kq^2}$, not $\tau^k$,
   $\tau^{kq}$, $\tau^{kq^2}$, whose product is $\tau^{2kq}$, not $1$. Class type 10 uses
   the correct ones, as does the CHEVIE table.
+
+- Correction to the CHEVIE table: class type 8 excludes $a \equiv b$, $a + 2b \equiv 0$
+  and $2a + b \equiv 0$ modulo $q + 1$, as does [SF73](@cite), Table 1a. CHEVIE has
+  $a \equiv 0$ and $b \equiv 0$, which are valid, in place of the last two.
 
 - See also: [Enn63](@cite), [Enn62](@cite), [Ste51](@cite).
 """
