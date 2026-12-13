@@ -95,16 +95,16 @@ With exceptions:
   2*n1 ∈ (q - 1)ℤ
 <6, h> = 0
 With exceptions:
-  2*m1 - n1 ∈ (q - 1)ℤ
   m1 - 2*n1 ∈ (q - 1)ℤ
   m1 + n1 ∈ (q - 1)ℤ
+  2*m1 - n1 ∈ (q - 1)ℤ
 <7, h> = 0
 With exceptions:
   n1 ∈ (q - 1)ℤ
 <8, h> = 0
 With exceptions:
-  q*n1 ∈ (q^2 + q + 1)ℤ
   q*n1 + n1 ∈ (q^2 + q + 1)ℤ
+  q*n1 ∈ (q^2 + q + 1)ℤ
 ```
 
 This suggest a decomposition of $\chi_2\otimes\chi_2$ into $\chi_1+2\chi_2+2\chi_3$ “in general”.
