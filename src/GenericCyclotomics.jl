@@ -512,7 +512,7 @@ julia> E(q-1)^(q-1)
 1
 
 julia> E(3)^2
--E(3) - 1
+-1 - E(3)
 
 julia> S, E, q = generic_cyclotomic_ring(congruence=(ZZ(1),ZZ(3)), power=2)
 (Generic cyclotomic ring over Rational field, Generator of Generic cyclotomic ring over Rational field, q)
